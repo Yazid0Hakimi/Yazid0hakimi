@@ -1,87 +1,68 @@
-# Hi 👋, I'm El Yazid HAKIMI
+# 👋 Hi, I'm El Yazid HAKIMI
 
-## Future DevOps Engineer | Cloud & Automation Enthusiast
+### 🚀 Cloud DevOps Engineer | Infrastructure Enthusiast
 
-I am currently specializing in **DevOps**, **cloud computing**, and **automation**. With hands-on experience in **Kubernetes**, **AWS**, **Docker**, **Terraform**, and **CI/CD pipelines**, I am passionate about creating robust, scalable infrastructure and optimizing software delivery. I thrive on improving efficiency, scalability, and security while continuously enhancing my technical skills.
+DevOps engineer with hands-on experience in automating cloud infrastructure, managing CI/CD pipelines, and deploying containerized applications. Skilled in **Azure**, **AWS**, **Kubernetes**, and **Terraform**.
 
 ---
 
-### 🌐 Technologies & Tools
+## 🔧 Skills
 
-#### **Cloud & Infrastructure**
-<p align="left">
-    <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
-    </a>
-    <a href="https://www.terraform.io/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="terraform" width="40" height="40"/>
-    </a>
-    <a href="https://kubernetes.io" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/>
-    </a>
-    <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-    </a>
-</p>
+- **Cloud & Infra**: Azure, AWS, AKS, EKS, EC2, RDS  
+- **IaC**: Terraform, Ansible  
+- **Containers**: Docker, Kubernetes, Helm  
+- **CI/CD & GitOps**: Azure DevOps, GitHub Actions, Jenkins, FluxCD, ArgoCD  
+- **Monitoring**: Prometheus, Grafana, Application Insights  
+- **Dev/Code**: Java, Spring Boot, Node.js, React, Python, TypeScript  
 
-#### **CI/CD & Automation**
-<p align="left">
-    <a href="https://www.jenkins.io/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="jenkins" width="40" height="40"/>
-    </a>
-    <a href="https://www.ansible.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ansible/ansible-original-wordmark.svg" alt="ansible" width="40" height="40"/>
-    </a>
-    <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-    </a>
-   
-</p>
+---
 
-#### **Programming & Scripting**
-<p align="left">
-    <a href="https://www.python.org" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-    </a>
-    <a href="https://www.java.com" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-    </a>
-    <a href="https://www.javascript.com" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-    </a>
-    <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-    </a>
-</p>
+## 🧑‍💻 Current Role
 
-#### **Databases & Monitoring**
+**DevOps & Cloud Engineer Intern** – *Capgemini Morocco*  
+**March 2025 – Present**
+
+- Automating Azure infrastructure with Terraform and CI/CD  
+- Deploying microservices to AKS with GitOps (FluxCD)  
+- Monitoring and autoscaling with Prometheus, Grafana, and HPA  
+
+---
+
+## 🛠 Tools & Platforms
+
 <p align="left">
-    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-    </a>
-    <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-    </a>
-    <a href="https://www.prometheus.io/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original-wordmark.svg" alt="prometheus" width="40" height="40"/>
-    </a>
-    <a href="https://grafana.com" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original-wordmark.svg" alt="grafana" width="40" height="40"/>
-    </a>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40"/>
+  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/fluxcd/flux2/main/docs/static/img/flux-icon@2x.png" width="40"/>
+  <img src="https://raw.githubusercontent.com/argoproj/argo-cd/master/docs/assets/logo.png" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original-wordmark.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original-wordmark.svg" width="40"/>
 </p>
 
 ---
 
-### Contact
+## 📜 Certifications
 
-If you have any opportunities or would like to connect, I would be thrilled to hear from you. Please feel free to reach out to me via:
-
-[![Email](https://img.shields.io/badge/Email-yazid.hakimi.2002@gmail.com-blue)](mailto:yazid.hakimi.2002@gmail.com)
-
-preferred contact method:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/el-yazid-hakimi-b37319210)
+- Terraform Associate – HashiCorp  
+- Azure AI Fundamentals – Microsoft  
+- AWS Partner Accreditation – Technical & Business  
 
 ---
 
-Let's collaborate and create something great together!
+## 📫 Contact
+
+- 📧 Email: [yazid.hakimi.2002@gmail.com](mailto:yazid.hakimi.2002@gmail.com)  
+- 🔗 LinkedIn: [linkedin.com/in/el-yazid-hakimi](https://linkedin.com/in/el-yazid-hakimi)  
+- 💻 GitHub: [github.com/Yazid0Hakimi](https://github.com/Yazid0Hakimi)
+
+---
