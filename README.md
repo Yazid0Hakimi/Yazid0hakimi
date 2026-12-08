@@ -1,68 +1,148 @@
-# 👋 Hi, I'm El Yazid HAKIMI
+# Hi there 👋, I'm El Yazid Hakimi
 
-### 🚀 Cloud DevOps Engineer | Infrastructure Enthusiast
+## ☁️ Cloud • DevOps • DevSecOps • MLOps Engineer
 
-DevOps engineer with hands-on experience in automating cloud infrastructure, managing CI/CD pipelines, and deploying containerized applications. Skilled in **Azure**, **AWS**, **Kubernetes**, and **Terraform**.
+Cloud & DevOps Engineer passionate about building scalable, secure, and automated cloud platforms.
 
----
-
-## 🔧 Skills
-
-- **Cloud & Infra**: Azure, AWS, AKS, EKS, EC2, RDS  
-- **IaC**: Terraform, Ansible  
-- **Containers**: Docker, Kubernetes, Helm  
-- **CI/CD & GitOps**: Azure DevOps, GitHub Actions, Jenkins, FluxCD, ArgoCD  
-- **Monitoring**: Prometheus, Grafana, Application Insights  
-- **Dev/Code**: Java, Spring Boot, Node.js, React, Python, TypeScript  
+Currently working on Azure cloud operations, Infrastructure as Code, CI/CD, Kubernetes, observability, and security automation while exploring AIOps and MLOps.
 
 ---
 
-## 🧑‍💻 Current Role
+## 🚀 About Me
 
-**DevOps & Cloud Engineer Intern** – *Capgemini Morocco*  
-**March 2025 – Present**
-
-- Automating Azure infrastructure with Terraform and CI/CD  
-- Deploying microservices to AKS with GitOps (FluxCD)  
-- Monitoring and autoscaling with Prometheus, Grafana, and HPA  
+- 🔭 Cloud & DevOps Engineer
+- ☁️ Specialized in Azure, Terraform, Kubernetes, and CI/CD
+- 🛡️ Interested in DevSecOps, Cloud Governance, and Security Automation
+- 🤖 Exploring MLOps, AIOps, and AI-powered Infrastructure
+- 📚 Continuously learning and sharing cloud engineering best practices
+- 🌍 Based in Casablanca, Morocco
 
 ---
 
-## 🛠 Tools & Platforms
+## 🏆 Certifications
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/fluxcd/flux2/main/docs/static/img/flux-icon@2x.png" width="40"/>
-  <img src="https://raw.githubusercontent.com/argoproj/argo-cd/master/docs/assets/logo.png" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original-wordmark.svg" width="40"/>
+- Microsoft Certified: Azure Administrator Associate (AZ-104)
+- Microsoft Certified: Azure AI Fundamentals (AI-900)
+- HashiCorp Certified: Terraform Associate
+- Preparing for:
+  - AZ-400 DevOps Engineer Expert
+  - Google Cloud Digital Leader
+
+---
+
+## 🛠️ Tech Stack
+
+### ☁️ Cloud Platforms
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+
+### Infrastructure as Code
+
+![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+
+### Containers & Kubernetes
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AKS](https://img.shields.io/badge/AKS-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+
+### CI/CD & GitOps
+
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![FluxCD](https://img.shields.io/badge/FluxCD-5468FF?style=for-the-badge)
+
+### Monitoring & Observability
+
+![Azure Monitor](https://img.shields.io/badge/Azure_-badge&logo=grafana&logoColor=white
+https://img.shields.io/badge/Application_Insights-68217A?style=for-the-badge
+
+### Languages
+
+https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
+https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white
+https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white
+https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white
+https://img.shields.io/badge/Java-ED8B00?style=for-the-badge
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Yazid0Hakimi&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yazid0Hakimi&layout=compact&theme=tokyonight" />
 </p>
 
 ---
 
-## 📜 Certifications
+## 🔥 GitHub Streak
 
-- Terraform Associate – HashiCorp  
-- Azure AI Fundamentals – Microsoft  
-- AWS Partner Accreditation – Technical & Business  
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Yazid0Hakimi&theme=tokyonight" />
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Yazid0Hakimi&theme=tokyonight&row=1&column=7" />
+</p>
 
 ---
 
-## 📫 Contact
+## 📈 Activity Graph
 
-- 📧 Email: [yazid.hakimi.2002@gmail.com](mailto:yazid.hakimi.2002@gmail.com)  
-- 🔗 LinkedIn: [linkedin.com/in/el-yazid-hakimi](https://linkedin.com/in/el-yazid-hakimi)  
-- 💻 GitHub: [github.com/Yazid0Hakimi](https://github.com/Yazid0Hakimi)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yazid0Hakimi&theme=tokyo-night" />
+</p>
 
 ---
+
+## 🤖 Current Interests
+
+- Azure Architecture
+- Platform Engineering
+- DevSecOps
+- FinOps
+- GitOps
+- Kubernetes
+- Terraform Enterprise
+- MLOps
+- AIOps
+- Azure OpenAI
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+<a href="https://github.com/Yazid0Hakimi">
+<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/el-yazid-hakimi/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+</p>
+
+---
+
+## 💡 Philosophy
+
+> Automate everything that is repeatable.
+>
+> Secure everything that is exposed.
+>
+> Monitor everything that matters.
+>
+> Document everything that scales.
+
+---
+
+https://komarev.com/ghpvc/?username=Yazid0Hakimi&style=for-the-badge&color=blue
